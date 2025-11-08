@@ -1,0 +1,253 @@
+body {
+  padding-top: 90px;
+}
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f7f5fb;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  color: #6a1b9a;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+p {
+  color: #555;
+}
+
+.Nosotros {
+  max-width: 1100px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: #fff;
+  border-radius: 20px;
+  border: 3px solid #d1c4e9;
+  box-shadow: 0 0 15px rgba(179, 157, 219, 0.4);
+}
+
+.Nosotros h1 {
+  font-size: 2em;
+  margin-bottom: 10px;
+}
+
+.Nosotros p {
+  text-align: justify;
+  margin-bottom: 30px;
+  font-size: 1.05em;
+}
+
+.nosotros-imagen img {
+  width: 100%;
+  max-width: 900px;
+  height: auto;
+  border-radius: 90px;
+  border: 2px solid #b39ddb;
+  box-shadow: 0 0 10px rgba(126, 87, 194, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+}
+img {
+  width: 100%;     
+  height: auto;      
+  display: block;    
+}
+
+.info-contacto {
+  background-color: #f3e5f5;
+  padding: 25px;
+  border-radius: 15px;
+  margin-bottom: 30px;
+  border: 2px solid #d1c4e9;
+}
+
+.info-contacto h2 {
+  margin-top: 0;
+  color: #4a148c;
+}
+
+.info-contacto p {
+  margin: 8px 0;
+}
+
+.redes-sociales {
+  margin-top: 15px;
+  text-align: center;
+}
+
+.redes-sociales a {
+  color: #7e57c2;
+  text-decoration: none;
+  font-weight: 600;
+  margin: 0 5px;
+  transition: color 0.3s;
+}
+
+.redes-sociales a:hover {
+  color: #512da8;
+}
+
+.faq {
+  background-color: #ede7f6;
+  padding: 25px;
+  border-radius: 15px;
+  border: 2px solid #d1c4e9;
+  margin-bottom: 40px;
+}
+
+.faq h1 {
+  text-align: center;
+  color: #6a1b9a;
+}
+
+details {
+  background-color: #fff;
+  border: 1px solid #d1c4e9;
+  border-radius: 10px;
+  padding: 10px 15px;
+  margin: 10px 0;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+details:hover {
+  background-color: #f8f4fc;
+}
+
+summary {
+  font-weight: 600;
+  color: #4a148c;
+}
+
+details p {
+  margin-top: 10px;
+  color: #555;
+  font-size: 0.95em;
+}
+
+.galeria {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 20px;
+  border: 3px solid #d1c4e9;
+  box-shadow: 0 0 10px rgba(179, 157, 219, 0.3);
+  margin-bottom: 50px;
+}
+
+.contenedor-galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.producto {
+  background-color: #f8f6fb;
+  border-radius: 15px;
+  text-align: center;
+  padding: 15px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  border: 2px solid #e1bee7;
+}
+
+.producto:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(126, 87, 194, 0.4);
+}
+
+.producto img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.producto h3 {
+  color: #4a148c;
+  margin: 5px 0;
+}
+
+.producto p {
+  font-weight: bold;
+  color: #333;
+}
+
+
+.formulario-clientes {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 20px;
+  border: 3px solid #d1c4e9;
+  box-shadow: 0 0 10px rgba(179, 157, 219, 0.3);
+  max-width: 900px;
+  margin: 0 auto 50px;
+}
+
+.formulario-clientes h1 {
+  text-align: center;
+}
+
+.formulario-clientes form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.formulario-clientes label {
+  font-weight: bold;
+  color: #4a148c;
+}
+
+.formulario-clientes input,
+.formulario-clientes select,
+.formulario-clientes textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 1em;
+  background-color: #fafafa;
+  transition: border-color 0.3s;
+}
+
+.formulario-clientes input:focus,
+.formulario-clientes select:focus,
+.formulario-clientes textarea:focus {
+  border-color: #7e57c2;
+  outline: none;
+}
+
+.formulario-clientes button {
+  background-color: #7e57c2;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  font-size: 1em;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.formulario-clientes button:hover {
+  background-color: #5e35b1;
+  transform: scale(1.05);
+}
+
+
+@media (max-width: 768px) {
+  .Nosotros, .galeria, .formulario-clientes {
+    padding: 20px;
+  }
+
+  .contenedor-galeria {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+
+
+ 
